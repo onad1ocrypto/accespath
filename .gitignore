@@ -3,6 +3,7 @@ static/accesspath-ui/node_modules/
 static/accesspath-ui/dist/
 .env
 .env.*
+.local-submission-drafts/
 *.log
 .DS_Store
 Thumbs.db

@@ -49,8 +49,6 @@ forge deploy -e production
 
 ## Documentation
 
+- [Privacy Policy](PRIVACY.md)
 - [Permissions, Security & Known Limitations](docs/PERMISSIONS_AND_LIMITATIONS.md)
-- [Judge Installation & Testing Guide](docs/JUDGE_INSTALL_AND_TESTING.md)
-- [Devpost Submission Draft](docs/DEVPOST_SUBMISSION_DRAFT.md)
-- [Video Demo Outline (< 5 min)](docs/VIDEO_DEMO_OUTLINE.md)
-- [Codegeist 2026 Submission Checklist](docs/SUBMISSION_CHECKLIST.md)
+- [Installation & Testing Guide](docs/JUDGE_INSTALL_AND_TESTING.md)
