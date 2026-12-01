@@ -1,0 +1,22 @@
+{
+  "name": "accesspath-forge-app",
+  "version": "0.2.0",
+  "private": true,
+  "description": "AccessPath — Manual accessibility journey tracking for Jira Cloud",
+  "scripts": {
+    "build:ui": "npm --prefix static/accesspath-ui run build",
+    "typecheck:backend": "tsc --noEmit",
+    "typecheck:ui": "npm --prefix static/accesspath-ui run typecheck",
+    "test": "node --test tests/statusEngine.test.ts tests/accessibilityChecks.test.ts",
+    "build": "npm run typecheck:backend && npm run typecheck:ui && npm run test && npm run build:ui"
+  },
+  "dependencies": {
+    "@forge/api": "^6.0.0",
+    "@forge/kvs": "^1.0.0",
+    "@forge/resolver": "^1.6.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.8.0"
+  }
+}
