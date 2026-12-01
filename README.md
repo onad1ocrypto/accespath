@@ -51,4 +51,3 @@ forge deploy -e production
 
 - [Privacy Policy](PRIVACY.md)
 - [Permissions, Security & Known Limitations](docs/PERMISSIONS_AND_LIMITATIONS.md)
-- [Installation & Testing Guide](docs/JUDGE_INSTALL_AND_TESTING.md)
