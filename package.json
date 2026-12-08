@@ -2,6 +2,7 @@
   "name": "accesspath-forge-app",
   "version": "0.2.0",
   "private": true,
+  "license": "UNLICENSED",
   "description": "AccessPath — Manual accessibility journey tracking for Jira Cloud",
   "scripts": {
     "build:ui": "npm --prefix static/accesspath-ui run build",

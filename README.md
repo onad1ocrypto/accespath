@@ -80,3 +80,9 @@ forge deploy -e production
 
 - [Privacy Policy](PRIVACY.md)
 - [Permissions, Security & Known Limitations](docs/PERMISSIONS_AND_LIMITATIONS.md)
+
+## Copyright
+
+Copyright © 2026 SASAM. All rights reserved.
+
+No license is granted to copy, modify, redistribute, or reuse this source code without prior written permission from the author. Third-party dependencies remain subject to their respective licenses.
